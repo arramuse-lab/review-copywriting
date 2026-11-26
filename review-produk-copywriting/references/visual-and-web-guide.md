@@ -58,7 +58,7 @@ Saat user meminta hasil dalam bentuk **halaman web**, buat file HTML mandiri (*s
    - Tombol toggle **`Frame & Panah: ON/OFF`** agar user bisa membandingkan foto ber-frame vs foto bersih.
 2. **Tab 1 — Artikel Review Web:**
    - Banner transparansi bila masih mode simulasi/placeholder.
-   - **Hero Split Editorial**: judul 4U + ringkasan + 3 kotak angka kunci di kiri, Foto 1 Model Glowing Ber-Frame + Panah Fitur di kanan.
+   - **Hero artikel** berisi judul, ringkasan, fakta kunci yang tersedia, dan foto utama sesuai kategori dengan bingkai dan panah fitur.
    - **Diagram Anatomi Fitur (4 Panah)** interaktif.
    - **Demo Pemakaian & Tekstur**: Foto 2 (demo aplikasi ber-frame + panah) + Foto 3 (macro tekstur) + kotak placeholder bukti nyata `[isi: …]`.
    - **Kelebihan & Kekurangan Jujur** (2 kolom seimbang).
@@ -67,7 +67,7 @@ Saat user meminta hasil dalam bentuk **halaman web**, buat file HTML mandiri (*s
    - **Verdict Akhir + CTA Lembut + Disclosure Affiliate**.
 3. **Tab 2 — Simulasi Feed Facebook:**
    - Switcher varian **Opsi A (Storytelling / FB Pro / Grup)** vs **Opsi B (Facebook Page / Direct-Sell)**.
-   - Teks dengan tombol nyata **`Lihat selengkapnya` / `Ringkas`** tepat di batas ±150 karakter pertama.
+   - Sediakan tombol **`Lihat selengkapnya` / `Ringkas`** dengan potongan awal sekitar 150 karakter untuk simulasi.
    - **Grid Album 4 Foto** khas Facebook (1 foto hero besar ber-frame di kiri + 3 foto bertumpuk di kanan) dengan **Lightbox zoom**.
-   - Kotak **Komentar Pertama** untuk menaruh link agar jangkauan organik Facebook aman.
+   - Tampilkan kotak **Komentar Pertama** jika brief menempatkan tautan di komentar.
    - Tombol **Salin Caption**, **Salin Komentar Pertama**, dan **Unduh Poster Ber-Frame PNG (`900×1200`)** langsung dari Canvas agar siap diunggah ke Facebook.

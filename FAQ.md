@@ -4,6 +4,10 @@
 
 Bisa. Sebutkan kanal pada brief, misalnya Shopee untuk judul dan deskripsi, Facebook untuk caption dan konsep album, atau Reels untuk hook dan naskah video pendek. Tambahkan batas karakter atau durasi yang Anda butuhkan.
 
+## Apa saja format baru di v1.4.0?
+
+Tersedia template video pendek berdurasi 15 dan 30 detik serta thread review produk. Saat meminta beberapa hook, sebutkan kebutuhan audiens dan manfaat yang bisa didukung oleh bukti.
+
 ## Apakah skill mendukung Bahasa Indonesia dan Inggris?
 
 Ya. Sebutkan bahasa, nada, dan sapaan pembaca, misalnya Bahasa Indonesia santai dengan sapaan “kamu” atau bahasa Inggris yang ringkas untuk deskripsi produk. Anda juga bisa meminta dua versi bahasa.
@@ -18,7 +22,7 @@ Skill bisa mulai dari spesifikasi yang tersedia dan memberi penanda seperti `[is
 
 ## Bagaimana skor audit dihitung?
 
-Skill memberi nilai 1–5 pada delapan kriteria. Kriterianya meliputi hook, kejelasan, manfaat, spesifisitas dan bukti, keberatan pembeli, kejujuran klaim, nada dan keterbacaan, serta kejelasan ajakan bertindak. Skor maksimalnya 40. Hasil audit mencakup alasan penilaian, tiga perbaikan prioritas, dan versi revisi.
+Skill memberi nilai 1–5 pada delapan kriteria. Kriterianya meliputi hook, kejelasan, manfaat, spesifisitas dan bukti, keberatan pembeli, kejujuran klaim, nada dan keterbacaan, serta kejelasan ajakan bertindak. Skor maksimalnya 40. Hasil audit mencakup alasan penilaian, hingga tiga perbaikan prioritas, dan versi revisi.
 
 ## Bisa untuk konten affiliate?
 

@@ -1,6 +1,6 @@
 # Kerangka Copywriting
 
-Pilih satu kerangka per tulisan. Kerangka adalah alat bantu urutan, bukan template yang harus terlihat.
+Pilih satu kerangka per tulisan. Gunakan contoh sebagai pola untuk menyusun pesan dan isi detailnya dengan bukti yang tersedia.
 
 ## AIDA — Attention, Interest, Desire, Action
 Cocok untuk: landing page, iklan panjang, deskripsi produk.
@@ -31,7 +31,7 @@ Cocok untuk: bullet deskripsi produk & spesifikasi teknis.
 | Fitur | Keunggulan | Manfaat bagi pembeli |
 |---|---|---|
 | Bahan katun combed 30s | Lebih rapat & adem | Nyaman dipakai seharian di cuaca panas |
-| Baterai 5000 mAh | Kapasitas besar | Tidak perlu bawa powerbank untuk sehari |
+| Tiga kompartemen ritsleting | Ruang penyimpanan terpisah | Kelompokkan barang kerja dalam satu tas |
 
 ## 4U Headline — Useful, Urgent, Unique, Ultra-specific
 Uji setiap headline: apakah berguna, ada alasan sekarang, unik, dan sangat spesifik?
@@ -48,7 +48,7 @@ Uji setiap headline: apakah berguna, ada alasan sekarang, unik, dan sangat spesi
 
 ## Prinsip Psikologi (gunakan secara etis)
 - **Social proof**: rating, jumlah terjual, ulasan nyata.
-- **Specificity**: angka ganjil/spesifik lebih dipercaya ("4,8 dari 2.317 ulasan").
+- **Specificity**: sertakan detail yang bisa diperiksa, seperti rating beserta jumlah ulasan dari halaman produk.
 - **Loss aversion**: tunjukkan biaya tidak bertindak — tanpa urgensi palsu.
 - **Anchoring**: tampilkan harga pembanding yang benar sebelum harga promo.
 - **Reciprocity**: beri tips berguna dulu sebelum menjual.

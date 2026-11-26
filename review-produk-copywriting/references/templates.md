@@ -5,7 +5,7 @@ Ganti semua `[...]` dengan data nyata. Jika data belum ada, biarkan placeholder 
 ## 1. Review Blog / Artikel Affiliate (800–1500 kata)
 
 ```
-# Review [Produk]: [Hasil/janji spesifik] Setelah [Durasi] Pemakaian
+# Review [Produk]: [Manfaat atau hasil pemakaian yang bisa didukung]
 
 [Hook 1–2 kalimat: masalah atau hasil paling menarik]
 
@@ -13,8 +13,8 @@ Ganti semua `[...]` dengan data nyata. Jika data belum ada, biarkan placeholder 
 > Skor: [x]/10 · Harga: Rp[...] · Cocok untuk: [...]
 > Kesimpulan: [1 kalimat verdict]
 
-## Kenapa Aku Mencoba [Produk]
-[Konteks & kebutuhan pribadi]
+## Konteks Review
+[Kondisi pemakaian berdasarkan catatan pengguna, atau sumber spesifikasi]
 
 ## Desain & Kualitas
 ## Performa / Hasil Pemakaian
@@ -37,12 +37,21 @@ Ganti semua `[...]` dengan data nyata. Jika data belum ada, biarkan placeholder 
 [Kesimpulan + CTA lembut + disclosure affiliate bila ada]
 ```
 
-## 2. Script Video Pendek (TikTok/Reels/Shorts, 30–60 detik)
+## 2. Script Video Pendek (TikTok/Reels/Shorts)
+
+Gunakan durasi dari brief. Pilih pembagian waktu yang memberi cukup ruang untuk mengucapkan narasi dan membaca teks layar.
+
+| Durasi | Hook | Isi | CTA |
+| --- | --- | --- | --- |
+| 15 detik | 0–2 detik | 2–12 detik untuk satu situasi dan satu demo | 12–15 detik |
+| 30 detik | 0–3 detik | 3–24 detik untuk konteks, demo, dan satu catatan penting | 24–30 detik |
+
+Untuk 60 detik, gunakan struktur berikut.
 
 ```
 [0–3 dtk]  HOOK visual + teks layar: "[hook]"
 [3–10 dtk] Masalah / konteks: "[...]"
-[10–35 dtk] Demo 2–3 poin manfaat, tunjukkan bukti visual (before/after, tes)
+[10–35 dtk] Demo manfaat dengan foto produk, demonstrasi fitur, atau hasil uji yang tersedia
 [35–45 dtk] 1 kekurangan jujur: "Minusnya, [...]"
 [45–55 dtk] Verdict: "Worth it kalau kamu [...]"
 [55–60 dtk] CTA: "Link di keranjang kuning / bio"
@@ -92,7 +101,7 @@ Rekomendasi untuk [tipe pembeli].
 
 ### 5A. Facebook Storytelling / Soft-Sell (paling kuat untuk skincare & produk harian)
 ```
-[Baris 1–2: Hook ≤150 karakter — muncul sebelum "Lihat selengkapnya"]
+[Baris 1–2: Hook ringkas, sekitar 150 karakter]
 
 [Paragraf 1: Cerita/masalah yang relatable bagi target pembeli]
 
@@ -100,14 +109,14 @@ Rekomendasi untuk [tipe pembeli].
 
 [Paragraf 3: 1 catatan jujur / minus / siapa yang cocok & tidak cocok]
 
-[Pertanyaan pemancing komentar — ringan & relevan]
+[Pertanyaan ringan jika tujuan utamanya komentar]
 
-[Arahkan ke komentar pertama — jangan taruh link di caption]
+[CTA ke komentar pertama jika itu lokasi tautan]
 👇 Link produk & harga terbarunya aku taruh di kolom komentar pertama ya.
 
 ---
 💬 KOMENTAR PERTAMA (pasang segera setelah posting):
-Ini link resminya buat yang mau cek harga/promo hari ini: [isi: link]
+Cek detail produk di sini: [isi: link]
 (Catatan: [disclosure affiliate jika ada, mis. "link affiliate ya"])
 ```
 
@@ -145,7 +154,17 @@ CTA button: [Beli Sekarang / Pelajari Lebih Lanjut]
 Buat 3 varian hook berbeda sudut: masalah, hasil, social proof.
 ```
 
-## 7. Balasan Ulasan Pelanggan
+## 7. Thread Review Produk
+
+```
+1. [Hook dengan nama produk dan situasi pengguna]
+2. [Manfaat utama dan dasar penilaiannya]
+3. [Demo, hasil uji, atau detail produk yang bisa ditunjukkan]
+4. [Satu pertimbangan pembelian atau aspek yang masih perlu diuji]
+5. [Kesimpulan singkat, disclosure bila ada, dan satu CTA]
+```
+
+## 8. Balasan Ulasan Pelanggan
 
 **Ulasan positif:** terima kasih spesifik (sebut hal yang mereka puji) → perkuat → ajakan ringan kembali.
 

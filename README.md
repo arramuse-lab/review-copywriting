@@ -1,8 +1,8 @@
 # Review Produk & Copywriting
 
-Skill AI untuk menulis review produk, membuat copy jualan, dan memperbaiki draf pemasaran dalam Bahasa Indonesia atau Inggris. Versi paket **1.3.0**.
+Skill AI untuk menulis review produk, membuat copy jualan, dan memperbaiki draf pemasaran dalam Bahasa Indonesia atau Inggris. Versi paket **1.4.0**.
 
-[Paket ZIP v1.3.0](review-produk-copywriting-v1.3.0.zip) · [Instruksi skill](review-produk-copywriting/SKILL.md) · [FAQ](FAQ.md)
+[Paket ZIP v1.4.0](review-produk-copywriting-v1.4.0.zip) · [Instruksi skill](review-produk-copywriting/SKILL.md) · [FAQ](FAQ.md)
 
 ## Tentang skill ini
 
@@ -17,11 +17,17 @@ Skill ini membantu kreator, penjual marketplace, dan affiliate marketer menyusun
 
 Format yang tersedia mencakup postingan Facebook, deskripsi Shopee dan Tokopedia, artikel affiliate, naskah TikTok atau Reels, dan copy landing page. Panduan visual mencakup foto produk, bingkai dan panah fitur, serta rancangan halaman review interaktif.
 
+## Pembaruan v1.4.0
+
+- Positioning produk dan pilihan hook berdasarkan tahap pembelian audiens.
+- Audit copy dengan rubrik /40 dan prioritas pada klaim yang perlu bukti.
+- Template video pendek 15 dan 30 detik serta thread review produk.
+
 ## Instalasi
 
 ### ChatGPT
 
-1. Unduh [paket ZIP v1.3.0](review-produk-copywriting-v1.3.0.zip) dari GitHub.
+1. Unduh [paket ZIP v1.4.0](review-produk-copywriting-v1.4.0.zip) dari GitHub.
 2. Buka **Plugins → Skills**, pilih **Create → Upload from your computer**, lalu unggah ZIP.
 3. Setelah skill tersedia, panggil `@review-produk-copywriting` di percakapan baru.
 
@@ -49,6 +55,7 @@ Saat harga, hasil tes, atau testimoni belum tersedia, skill menggunakan penanda 
 | --- | --- |
 | [SKILL.md](review-produk-copywriting/SKILL.md) | Alur kerja, rubrik audit, dan cara menangani klaim |
 | [frameworks.md](review-produk-copywriting/references/frameworks.md) | AIDA, PAS, BAB, FAB, formula headline 4U, dan contoh hook |
+| [positioning-and-editing.md](review-produk-copywriting/references/positioning-and-editing.md) | Positioning, pemilihan hook, bukti klaim, dan langkah penyuntingan |
 | [templates.md](review-produk-copywriting/references/templates.md) | Template artikel, video pendek, marketplace, media sosial, dan iklan |
 | [visual-and-web-guide.md](review-produk-copywriting/references/visual-and-web-guide.md) | Arahan foto, desain penunjuk fitur, dan rancangan halaman review web |
 
@@ -58,4 +65,4 @@ Pertanyaan tentang instalasi, bahasa, audit, bukti klaim, dan materi visual ters
 
 ## Lisensi
 
-File [LICENSE](LICENSE) di repositori berisi GNU GPL v3. Metadata [SKILL.md](review-produk-copywriting/SKILL.md) dari paket v1.3.0 mencantumkan MIT.
+File [LICENSE](LICENSE) di repositori berisi GNU GPL v3. Metadata [SKILL.md](review-produk-copywriting/SKILL.md) dari paket v1.4.0 mencantumkan MIT.
