@@ -39,6 +39,8 @@ Salin folder [`review-produk-copywriting/`](review-produk-copywriting/) beserta 
 
 ## Contoh penggunaan
 
+<img src="https://images.pexels.com/photos/7382421/pexels-photo-7382421.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260" alt="Model memegang tumbler di ruang kerja" width="420">
+
 Cantumkan produk, calon pembeli, kanal, tujuan, dan fakta yang bisa digunakan. Sebutkan batas karakter atau durasi jika ada.
 
 > @review-produk-copywriting Buat dua hook Reels dan naskah 30 detik untuk tumbler 500 ml. Audiens pekerja kantor. Gunakan kapasitas sebagai fakta dan sisakan tempat untuk hasil uji daya tahan es.
