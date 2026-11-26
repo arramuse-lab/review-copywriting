@@ -1,1 +1,61 @@
-# review-copywriting
+# Review Produk & Copywriting
+
+Skill AI untuk menulis review produk, membuat copy jualan, dan memperbaiki draf pemasaran dalam Bahasa Indonesia atau Inggris. Versi paket **1.3.0**.
+
+[Paket ZIP v1.3.0](review-produk-copywriting-v1.3.0.zip) · [Instruksi skill](review-produk-copywriting/SKILL.md) · [FAQ](FAQ.md)
+
+## Tentang skill ini
+
+Skill ini membantu kreator, penjual marketplace, dan affiliate marketer menyusun konten sesuai kanal dan bukti yang tersedia.
+
+| Mode | Hasil |
+| --- | --- |
+| Tulis review produk | Hook, ringkasan, pembahasan manfaat dan kekurangan, serta ajakan bertindak |
+| Tulis copy jualan | Deskripsi marketplace, caption, headline, atau iklan dengan 2–3 opsi hook |
+| Audit copy | Skor maksimal 40, tiga perbaikan prioritas, dan versi revisi |
+| Edit bagian tertentu | Revisi pada bagian yang diminta dengan mempertahankan gaya draf |
+
+Format yang tersedia mencakup postingan Facebook, deskripsi Shopee dan Tokopedia, artikel affiliate, naskah TikTok atau Reels, dan copy landing page. Panduan visual mencakup foto produk, bingkai dan panah fitur, serta rancangan halaman review interaktif.
+
+## Instalasi
+
+### ChatGPT
+
+1. Unduh [paket ZIP v1.3.0](review-produk-copywriting-v1.3.0.zip) dari GitHub.
+2. Buka **Plugins → Skills**, pilih **Create → Upload from your computer**, lalu unggah ZIP.
+3. Setelah skill tersedia, panggil `@review-produk-copywriting` di percakapan baru.
+
+Lihat [panduan Skills di ChatGPT](https://help.openai.com/id-id/articles/20001066-skills-in-chatgpt) untuk detail impor.
+
+### Codex dan agen yang mendukung Agent Skills
+
+Salin folder [`review-produk-copywriting/`](review-produk-copywriting/) beserta subfolder `references/` ke direktori skill agen Anda. Untuk instalasi per proyek di Codex, gunakan `.agents/skills/review-produk-copywriting/SKILL.md` dari root proyek. [Panduan skill Codex](https://learn.chatgpt.com/docs/build-skills)
+
+## Contoh penggunaan
+
+Cantumkan produk, calon pembeli, kanal, tujuan, dan fakta yang bisa digunakan. Sebutkan batas karakter atau durasi jika ada.
+
+> @review-produk-copywriting Buat dua hook Reels dan naskah 30 detik untuk tumbler 500 ml. Audiens pekerja kantor. Gunakan kapasitas sebagai fakta dan sisakan tempat untuk hasil uji daya tahan es.
+
+> @review-produk-copywriting Audit caption Shopee berikut dengan skor /40. Beri tiga perbaikan prioritas dan tulis versi revisi yang tetap santai. [Tempel caption]
+
+> @review-produk-copywriting Tulis review Facebook dalam Bahasa Indonesia dan versi bahasa Inggris untuk [produk]. Sertakan satu kekurangan yang saya alami, disclosure affiliate, dan konsep tiga foto. [Tambahkan catatan pemakaian]
+
+Saat harga, hasil tes, atau testimoni belum tersedia, skill menggunakan penanda untuk informasi yang perlu dilengkapi.
+
+## Isi paket
+
+| File | Isi |
+| --- | --- |
+| [SKILL.md](review-produk-copywriting/SKILL.md) | Alur kerja, rubrik audit, dan cara menangani klaim |
+| [frameworks.md](review-produk-copywriting/references/frameworks.md) | AIDA, PAS, BAB, FAB, formula headline 4U, dan contoh hook |
+| [templates.md](review-produk-copywriting/references/templates.md) | Template artikel, video pendek, marketplace, media sosial, dan iklan |
+| [visual-and-web-guide.md](review-produk-copywriting/references/visual-and-web-guide.md) | Arahan foto, desain penunjuk fitur, dan rancangan halaman review web |
+
+## FAQ
+
+Pertanyaan tentang instalasi, bahasa, audit, bukti klaim, dan materi visual tersedia di [FAQ](FAQ.md).
+
+## Lisensi
+
+File [LICENSE](LICENSE) di repositori berisi GNU GPL v3. Metadata [SKILL.md](review-produk-copywriting/SKILL.md) dari paket v1.3.0 mencantumkan MIT.
