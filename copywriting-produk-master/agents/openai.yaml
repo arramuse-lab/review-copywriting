@@ -1,0 +1,19 @@
+interface:
+  display_name: copywriting produk master
+  short_description: 'Master skill gabungan untuk seluruh alur copywriting, review
+    produk, editing, product marketing, dan psikologi pemasaran (ID & EN): menyusun
+    konteks produk & brand voice, menulis postingan Facebook (Feed/FB Pro/Grup/Page)
+    dengan karakter model konsisten Patty + frame editorial & panah fitur, halaman
+    web review interaktif + ekspor poster PNG, listing marketplace (Shopee/Tokopedia/TikTok
+    Shop), landing/pricing/homepage copy, audit & edit copy 7-sweeps (skor /40), serta
+    strategi persuasi etis. Wajib tanpa simbol em-dash selamanya, tanpa gaya AI, dan
+    semua klaim harus bisa dibuktikan.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

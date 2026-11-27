@@ -4,6 +4,12 @@ Skill AI untuk menulis review produk, membuat copy jualan, dan memperbaiki draf 
 
 [Paket ZIP v1.4.0](review-produk-copywriting-v1.4.0.zip) · [Instruksi skill](review-produk-copywriting/SKILL.md) · [FAQ](FAQ.md)
 
+## Copywriting Produk Master v1.0.0
+
+Skill terpadu untuk menyusun positioning, menulis konten Facebook dan marketplace, membuat visual dengan karakter Patty, serta mengaudit copy dengan metode Seven Sweeps dan skor maksimal 40.
+
+[Instruksi Copywriting Produk Master](copywriting-produk-master/SKILL.md) · [ZIP Master untuk impor ke ChatGPT](copywriting-produk-master-v1.0.0.zip) · [Lisensi referensi](copywriting-produk-master/THIRD-PARTY-NOTICES.txt)
+
 ## Tentang skill ini
 
 Skill ini membantu kreator, penjual marketplace, dan affiliate marketer menyusun konten sesuai kanal dan bukti yang tersedia.
