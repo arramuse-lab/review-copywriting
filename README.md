@@ -57,23 +57,6 @@ Cantumkan produk, calon pembeli, kanal, tujuan, dan fakta yang bisa digunakan. S
 
 Saat harga, hasil tes, atau testimoni belum tersedia, skill menggunakan penanda untuk informasi yang perlu dilengkapi.
 
-## Contoh visual Glad2Glow Facial Wash
-
-Foto contoh untuk simulasi postingan Facebook nomor 1, Glad2Glow Facial Wash All Series. Foto produk diambil dari Google Image, foto model memakai karakter Siena.
-
-| Foto | Keterangan |
-| --- | --- |
-| ![Karakter Siena](assets/contoh-glad2glow/character-patty.jpg) | Karakter model Siena, atasan pink dan kacamata pink di kepala |
-| ![Hero produk](assets/contoh-glad2glow/g2g-no1-hero.jpg) | Foto hero produk nomor 1 |
-| ![Model hero](assets/contoh-glad2glow/model-hero.jpg) | Model memegang produk |
-| ![Model memakai produk](assets/contoh-glad2glow/model-apply.jpg) | Model memakai produk di wajah |
-| ![Hero glowing](assets/contoh-glad2glow/glow-hero.jpg) | Foto hero dengan efek glowing |
-| ![Pemakaian glowing](assets/contoh-glad2glow/glow-apply.jpg) | Pemakaian produk dengan efek glowing |
-| ![Hero](assets/contoh-glad2glow/hero.jpg) | Foto hero produk |
-| ![Highlight](assets/contoh-glad2glow/highlight.jpg) | Foto highlight produk |
-| ![Model dengan produk](assets/contoh-glad2glow/patty-g2g-no1.jpg) | Model memegang tube produk |
-| ![Tekstur](assets/contoh-glad2glow/texture.jpg) | Foto tekstur produk |
-
 ## Isi paket
 
 | File | Isi |
