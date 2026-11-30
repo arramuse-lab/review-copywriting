@@ -1,76 +1,51 @@
-# Review Produk & Copywriting
+# Product Reviews & Copywriting
 
-Skill AI untuk menulis review produk, membuat copy jualan, dan memperbaiki draf pemasaran dalam Bahasa Indonesia atau Inggris. Versi paket **1.4.0**.
+[English](README.md) · [Filipino](README.fil.md) · [Tiếng Việt](README.vi.md) · [ภาษาไทย](README.th.md) · [Bahasa Indonesia](README.id.md)
 
-[Paket ZIP v1.4.0](review-produk-copywriting-v1.4.0.zip) · [Instruksi skill](review-produk-copywriting/SKILL.md) · [FAQ](FAQ.md)
+A 500 ml capacity belongs on the spec sheet. “Keeps ice all day” needs a test. These two skills help sellers, creators, and affiliates turn what they know about a product into reviews, listings, and short videos buyers can use. Both packages are written for Indonesian and English copy. Choose the language and tone in your brief.
 
-## Copywriting Produk Master v1.0.0
+## Choose a skill
 
-Skill terpadu untuk menyusun positioning, menulis konten Facebook dan marketplace, membuat visual dengan karakter Patty, serta mengaudit copy dengan metode Seven Sweeps dan skor maksimal 40.
+| Package | When to use it | Files |
+| --- | --- | --- |
+| **Product Review & Copywriting · v1.4.0** | Write a review with pros and cons, draft sales copy with two or three opening lines, audit a draft out of 40, or edit a single headline in the author's voice. | [Download ZIP](review-produk-copywriting-v1.4.0.zip) · [Instructions](review-produk-copywriting/SKILL.md) |
+| **Copywriting Produk Master · v1.0.0** | Give a campaign a consistent voice across Facebook posts, marketplace listings, and landing pages. It includes guidance for the recurring character Patty, product images with feature callouts, and editing with Seven Sweeps. | [Download ZIP](copywriting-produk-master-v1.0.0.zip) · [Instructions](copywriting-produk-master/SKILL.md) |
 
-[Instruksi Copywriting Produk Master](copywriting-produk-master/SKILL.md) · [ZIP Master untuk impor ke ChatGPT](copywriting-produk-master-v1.0.0.zip) · [Lisensi referensi](copywriting-produk-master/THIRD-PARTY-NOTICES.txt)
+<img src="assets/contoh-glad2glow/g2g-no1-hero.jpg" alt="A model holding a lavender tube next to three pastel Glad2Glow tubes." width="260">
 
-## Tentang skill ini
+*Illustrative product photo from the Glad2Glow examples*
 
-Skill ini membantu kreator, penjual marketplace, dan affiliate marketer menyusun konten sesuai kanal dan bukti yang tersedia.
+<a name="instalasi"></a>
 
-| Mode | Hasil |
-| --- | --- |
-| Tulis review produk | Hook, ringkasan, pembahasan manfaat dan kekurangan, serta ajakan bertindak |
-| Tulis copy jualan | Deskripsi marketplace, caption, headline, atau iklan dengan 2–3 opsi hook |
-| Audit copy | Skor maksimal 40, tiga perbaikan prioritas, dan versi revisi |
-| Edit bagian tertentu | Revisi pada bagian yang diminta dengan mempertahankan gaya draf |
+## Installation
 
-Format yang tersedia mencakup postingan Facebook, deskripsi Shopee dan Tokopedia, artikel affiliate, naskah TikTok atau Reels, dan copy landing page. Panduan visual mencakup foto produk, bingkai dan panah fitur, serta rancangan halaman review interaktif.
+- **ChatGPT:** Download the ZIP for the skill you want. In a workspace with Skills enabled, open **Plugins → Skills → Add → Upload from your computer** and select the ZIP. Then use the skill name in a conversation. [ChatGPT Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+- **Codex:** Copy the entire skill folder into `.agents/skills/` at the root of your project. For example, the review skill's entry point will be `.agents/skills/review-produk-copywriting/SKILL.md`. Keep the bundled references and assets with the skill. [Codex skills guide](https://learn.chatgpt.com/docs/build-skills)
 
-## Pembaruan v1.4.0
+## Try it on a product
 
-- Positioning produk dan pilihan hook berdasarkan tahap pembelian audiens.
-- Audit copy dengan rubrik /40 dan prioritas pada klaim yang perlu bukti.
-- Template video pendek 15 dan 30 detik serta thread review produk.
+Give the skill a product, audience, channel, desired action, and facts you can verify. Add the original text for an edit or audit, and disclose any affiliate relationship. For a claim that still needs testing, the skill can leave a placeholder in the working draft.
 
-## Instalasi
+**Write a Reel**
 
-### ChatGPT
+> @review-produk-copywriting Write two English openings and a 30-second Reel script for a 500 ml tumbler aimed at office workers. The capacity is verified. Leave a placeholder for the ice-retention test.
 
-1. Unduh [paket ZIP v1.4.0](review-produk-copywriting-v1.4.0.zip) dari GitHub.
-2. Buka **Plugins → Skills**, pilih **Create → Upload from your computer**, lalu unggah ZIP.
-3. Setelah skill tersedia, panggil `@review-produk-copywriting` di percakapan baru.
+**Audit a listing**
 
-Lihat [panduan Skills di ChatGPT](https://help.openai.com/id-id/articles/20001066-skills-in-chatgpt) untuk detail impor.
+> @review-produk-copywriting Score this Shopee listing out of 40. Quote the weakest line, give me up to three priority fixes, and rewrite it in the same conversational English. [Paste listing]
 
-### Codex dan agen yang mendukung Agent Skills
+The audit scores eight criteria from 1 to 5, covering the opening, clarity, benefits, evidence, buyer objections, honesty, tone and readability, and the call to action.
 
-Salin folder [`review-produk-copywriting/`](review-produk-copywriting/) beserta subfolder `references/` ke direktori skill agen Anda. Untuk instalasi per proyek di Codex, gunakan `.agents/skills/review-produk-copywriting/SKILL.md` dari root proyek. [Panduan skill Codex](https://learn.chatgpt.com/docs/build-skills)
+**Plan a Facebook post and its visuals**
 
-## Contoh penggunaan
+> @copywriting-produk-master Use my notes to write an English Facebook review of [product]. Include one drawback I observed, put the affiliate disclosure in the first comment with the link, and suggest three photos showing what I actually tested. [Paste notes]
 
-<img src="https://images.pexels.com/photos/7382421/pexels-photo-7382421.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260" alt="Model memegang tumbler di ruang kerja" width="420">
+## Templates and examples
 
-Cantumkan produk, calon pembeli, kanal, tujuan, dan fakta yang bisa digunakan. Sebutkan batas karakter atau durasi jika ada.
+- [Writing templates](review-produk-copywriting/references/templates.md) include 15- and 30-second videos, review threads, and marketplace listings.
+- [Copywriting frameworks](review-produk-copywriting/references/frameworks.md) and the [positioning and editing guide](review-produk-copywriting/references/positioning-and-editing.md) help you match the opening to the buyer and the evidence.
+- The [visual guide](review-produk-copywriting/references/visual-and-web-guide.md) covers product photos, feature arrows, and interactive review pages. Browse the [Glad2Glow image examples](assets/contoh-glad2glow/) or read the [FAQ in Indonesian](FAQ.md).
 
-> @review-produk-copywriting Buat dua hook Reels dan naskah 30 detik untuk tumbler 500 ml. Audiens pekerja kantor. Gunakan kapasitas sebagai fakta dan sisakan tempat untuk hasil uji daya tahan es.
+## License notes
 
-> @review-produk-copywriting Audit caption Shopee berikut dengan skor /40. Beri tiga perbaikan prioritas dan tulis versi revisi yang tetap santai. [Tempel caption]
-
-> @review-produk-copywriting Tulis review Facebook dalam Bahasa Indonesia dan versi bahasa Inggris untuk [produk]. Sertakan satu kekurangan yang saya alami, disclosure affiliate, dan konsep tiga foto. [Tambahkan catatan pemakaian]
-
-Saat harga, hasil tes, atau testimoni belum tersedia, skill menggunakan penanda untuk informasi yang perlu dilengkapi.
-
-## Isi paket
-
-| File | Isi |
-| --- | --- |
-| [SKILL.md](review-produk-copywriting/SKILL.md) | Alur kerja, rubrik audit, dan cara menangani klaim |
-| [frameworks.md](review-produk-copywriting/references/frameworks.md) | AIDA, PAS, BAB, FAB, formula headline 4U, dan contoh hook |
-| [positioning-and-editing.md](review-produk-copywriting/references/positioning-and-editing.md) | Positioning, pemilihan hook, bukti klaim, dan langkah penyuntingan |
-| [templates.md](review-produk-copywriting/references/templates.md) | Template artikel, video pendek, marketplace, media sosial, dan iklan |
-| [visual-and-web-guide.md](review-produk-copywriting/references/visual-and-web-guide.md) | Arahan foto, desain penunjuk fitur, dan rancangan halaman review web |
-
-## FAQ
-
-Pertanyaan tentang instalasi, bahasa, audit, bukti klaim, dan materi visual tersedia di [FAQ](FAQ.md).
-
-## Lisensi
-
-File [LICENSE](LICENSE) di repositori berisi GNU GPL v3. Metadata [SKILL.md](review-produk-copywriting/SKILL.md) dari paket v1.4.0 mencantumkan MIT.
+The repository's [LICENSE](LICENSE) contains GNU GPL v3. Both skill manifests list MIT. The Master package includes [third-party notices](copywriting-produk-master/THIRD-PARTY-NOTICES.txt).
